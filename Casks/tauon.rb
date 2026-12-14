@@ -1,6 +1,6 @@
 cask "tauon" do
-  version "15.0.0"
-  sha256 "54fed6ebe8654a0fd81d75306c84e71eb9fb56db0f2e83c47c9f476d56fc4e4a"
+  version "15.1.1"
+  sha256 "4716be462b6036fb147a9daa17f66202d1cf067e4220573b37cbc55a466493b7"
 
   url "https://github.com/Taiko2k/Tauon/releases/download/v#{version}/Tauon.dmg"
   name "tauon"
